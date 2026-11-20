@@ -324,3 +324,31 @@ To https://github.com/Ed2496/xianggate-site.git
   ¤À­¶ ¯À§÷¶g³ø     <- weekly.html  [OK] ¤w¤º´O
   ¤À­¶ ·§©À¯Á¤Ş¤ÀªR   <- concept_analysis.html  [OK] ¤w¤º´O
 [»öªíªO] ¤º´O¦¡¡Afile:// ¥»¾÷»P GitHub Pages ¬Ò¥i¶}
+warning: in the working copy of 'run_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main ccae241] ç›¸é–˜é€±å ± é€±äº” 2026/11/13
+ 7 files changed, 306 insertions(+), 28 deletions(-)
+ create mode 100644 lambda/lambda_2026-W46.txt
+ create mode 100644 reports/2026-W46.html
+To https://github.com/Ed2496/xianggate-site.git
+   a2a29bf..ccae241  main -> main
+[é€±äº” 2026/11/13  9:00:56.29] å·² push åˆ° GitHub Pages 
+[é€±äº” 2026/11/13  9:01:01.73] å®Œæˆ 
+============================================== 
+[é€±äº” 2026/11/20  9:00:02.99] é–‹å§‹åŸ·è¡Œç›¸é–˜é€±å ± 
+[²Ä¤­¹Ò £N] 2026-W47  ©w½Z 0 ¡U §_¨M 0 ¡U ­Ô¿ï 11
+  TXT: C:\Users\ed249\Downloads\xianggate-site\lambda\lambda_2026-W47.txt
+  DB : C:\Users\ed249\Downloads\xianggate-site\xianggate.db
+[¬Û¹h¶g³ø] 2026-W47  as-of 2026-11-20T09:00:03
+  ¶×¤J¤é´Á°ò·Ç: modified¡]­×§ï¤é´Á¡^
+  ¤½¶}¦w¥ş¼Ò¦¡: ON(³vÀÉ©ú²ÓÁôÂÃ)
+  ±½´y¥Ø¿ı  : ['C:\\Users\\ed249\\Downloads\\TXT2026', 'C:\\Users\\ed249\\Downloads\\Transcripts-20260120']
+  ¯À§÷Á`¼Æ  : 3780¡]¥»¶g·s¼W 0¡^
+  ¦r¤¸Á`¶q  : 95,578,852¡]¥»¶g +0¡^
+  ¾ú¥v¶g¼Æ  : 51
+  ­º­¶      : C:\Users\ed249\Downloads\xianggate-site\weekly.html
+  «Ê¦s      : C:\Users\ed249\Downloads\xianggate-site\reports\2026-W47.html
+  ¼Ğ°O¼h    : mark_chain +0 µ§ ¡÷ C:\Users\ed249\Downloads\xianggate-site\xianggate.db
+[»öªíªO] ²£¥X C:\Users\ed249\Downloads\xianggate-site\index.html
+  ¤À­¶ ¯À§÷¶g³ø     <- weekly.html  [OK] ¤w¤º´O
+  ¤À­¶ ·§©À¯Á¤Ş¤ÀªR   <- concept_analysis.html  [OK] ¤w¤º´O
+[»öªíªO] ¤º´O¦¡¡Afile:// ¥»¾÷»P GitHub Pages ¬Ò¥i¶}
