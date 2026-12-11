@@ -391,4 +391,22 @@ To https://github.com/Ed2496/xianggate-site.git
 [é€±äº” 2026/11/27  9:00:29.80] å®Œæˆ 
 ============================================== 
 [é€±äº” 2026/12/04  9:00:09.60] é–‹å§‹åŸ·è¡Œç›¸é–˜é€±å ± 
-^C
+^C============================================== 
+[é€±äº” 2026/12/11  9:00:01.85] é–‹å§‹åŸ·è¡Œç›¸é–˜é€±å ± 
+[²Ä¤­¹Ò £N] 2026-W50  ©w½Z 0 ¡U §_¨M 0 ¡U ­Ô¿ï 11
+  TXT: C:\Users\ed249\Downloads\xianggate-site\lambda\lambda_2026-W50.txt
+  DB : C:\Users\ed249\Downloads\xianggate-site\xianggate.db
+[¬Û¹h¶g³ø] 2026-W50  as-of 2026-12-11T09:00:02
+  ¶×¤J¤é´Á°ò·Ç: modified¡]­×§ï¤é´Á¡^
+  ¤½¶}¦w¥ş¼Ò¦¡: ON(³vÀÉ©ú²ÓÁôÂÃ)
+  ±½´y¥Ø¿ı  : ['C:\\Users\\ed249\\Downloads\\TXT2026', 'C:\\Users\\ed249\\Downloads\\Transcripts-20260120']
+  ¯À§÷Á`¼Æ  : 3874¡]¥»¶g·s¼W 8¡^
+  ¦r¤¸Á`¶q  : 95,778,089¡]¥»¶g +18,268¡^
+  ¾ú¥v¶g¼Æ  : 54
+  ­º­¶      : C:\Users\ed249\Downloads\xianggate-site\weekly.html
+  «Ê¦s      : C:\Users\ed249\Downloads\xianggate-site\reports\2026-W50.html
+  ¼Ğ°O¼h    : mark_chain +2 µ§ ¡÷ C:\Users\ed249\Downloads\xianggate-site\xianggate.db
+[»öªíªO] ²£¥X C:\Users\ed249\Downloads\xianggate-site\index.html
+  ¤À­¶ ¯À§÷¶g³ø     <- weekly.html  [OK] ¤w¤º´O
+  ¤À­¶ ·§©À¯Á¤Ş¤ÀªR   <- concept_analysis.html  [OK] ¤w¤º´O
+[»öªíªO] ¤º´O¦¡¡Afile:// ¥»¾÷»P GitHub Pages ¬Ò¥i¶}
