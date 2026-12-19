@@ -168,5 +168,15 @@
     "coverage": 70,
     "ringed": 572,
     "orphans": 1290
+  },
+  {
+    "ts": "2026-12-19T09:43:10",
+    "data_date": "20261219",
+    "source": "記事20261219.csv + keep_notes_review.csv",
+    "notes": 4517,
+    "framed": 3156,
+    "coverage": 70,
+    "ringed": 576,
+    "orphans": 1310
   }
 ]
